@@ -1,0 +1,34 @@
+# ---------- LLM / Agent framework ----------
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-google-genai>=3.0.0
+langgraph>=1.0.0
+
+# ---------- Data handling ----------
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0          # .xlsx files
+xlrd>=2.0.1              # old .xls files
+pyarrow>=15.0.0          # .parquet files
+
+# ---------- SQL / Database ----------
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9   # PostgreSQL (optional)
+pymysql>=1.1.0           # MySQL (optional)
+
+# ---------- Statistics / Anomaly detection ----------
+scipy>=1.11.0
+scikit-learn>=1.4.0
+
+# ---------- Visualization ----------
+plotly>=5.20.0
+
+# ---------- UI ----------
+streamlit>=1.43.0
+
+# ---------- Reports ----------
+markdown>=3.5.0
+
+# ---------- Utilities ----------
+python-dotenv>=1.0.0
+rich>=13.7.0
